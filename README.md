@@ -8,12 +8,13 @@
 
 ### 🚀 Featured Projects
 
-- **[🐱 KuroCat](https://github.com/chanke17/KuroCat)** — Ultra-lightweight native desktop cat pet (macOS / Windows / Linux / UOS) with hardware-level full-state keyboard & mouse capture, 2.5D spherical head tracking, hunting boba eyes, and 4 switchable skins.
+- **[🐱 KuroCat (`v1.8.3`)](https://github.com/chanke17/KuroCat)** — Pure-native 2.5D desktop typing cat & OBS overlay (Swift / Win32 C++17 / GTK3, ~1.7 MB single binary, zero Electron/Tauri) for macOS, Windows, Linux & UOS. Official site: [kurocat.cc](https://kurocat.cc/) · [Direct Downloads](https://kurocat.cc/download/) · [134+ Skins & Plugin Market](https://workshop.kurocat.cc/).
 - **[🌸 linjian-huakai (林间花开)](https://github.com/chanke17/linjian-huakai)** — Three.js watercolor hand-painted interactive roaming experience.
 
 ---
 
 ### 🌐 Links
 
+- **KuroCat Official**: [kurocat.cc](https://kurocat.cc/) · [Workshop & Plugins](https://workshop.kurocat.cc/)
 - **Blog & Showcase**: [chanke17.github.io](https://chanke17.github.io)
 - **GitHub**: [github.com/chanke17](https://github.com/chanke17)
